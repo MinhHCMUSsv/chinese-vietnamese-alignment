@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Local raw datasets, caches, and model checkpoints (never commit large/copyrighted files)
+data/raw/
+data/raw_data/
+data/cache/
+data/models/
+
